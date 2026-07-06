@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Select-String .env)",
+      "Bash(awk '{print NR\": \"$0}' .env)",
+      "Bash(grep -iE '\\\\.ssh|ntuser|\\\\.npmrc|\\\\.gitconfig|\\\\.env$|credential|\\\\.aws|id_rsa|\\\\.pem$')",
+      "Bash(git -C /c/Users/Dell ls-files)",
+      "Bash(git -C /c/Users/Dell show --stat HEAD)",
+      "Bash(git -C /c/Users/Dell branch -a)"
+    ]
+  }
+}
